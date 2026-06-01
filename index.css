@@ -1,0 +1,538 @@
+body {
+  height: 100vh;
+  margin: 0; 
+  background: linear-gradient(135deg, #000000ea, #bf8637fc);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-image: url(fixed-bg.jpg);
+  /* background-image: url(yuvraj_demo.JPG); */
+  background-size: cover;
+} 
+
+/* NAVBAR BASE */
+.custom-nav {
+  position: fixed;
+   /* padding: 20px 0 !important;   */
+   margin-bottom: 50px !important;
+  top: 0;
+  left: 0; 
+  width: 100%;
+  margin: auto;
+   /* display: flex; */
+  /* justify-content: space-between; or center / space-around */
+  align-items: center;
+  /* padding: 0 40px; */
+  z-index: 1000;
+  /* background: rgba(83, 59, 59, 0.05); */
+  /* border: 1px solid rgb(0, 0, 0); */
+  border-radius: 38px;
+  /* margin: 20px; */
+
+  background: rgba(133, 122, 122, 0.116);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* LOGO */
+.logo {
+  color: #af4261;
+  background-color: #af4261;
+  font-size: 26px;
+  font-weight: bold;
+  background-image: linear-gradient(45deg, #f3ec78, #af4261);
+  background-clip: text;
+  color: transparent;
+}
+
+/* NAV ITEMS (Glass rounded style) */ 
+.nav-pill {
+  padding: 8px 18px;
+  margin: 0 5px;
+  border-radius: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #000000;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+/* ACTIVE ITEM (Orange background like screenshot) */
+.nav-pill.active {
+  background: #ff6a00;
+  border-color: #ff6a00;
+  color: #fff !important;
+}
+
+/* Hover effect */
+.nav-pill:hover {
+  background: rgba(255, 255, 255, 0.1);
+  /* color: #ff6a00; */
+  background-color: #ff6a00;
+  color: white;
+}
+
+/* Resume Button */
+.resume-btn {
+  padding: 8px 18px;
+  border-radius: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #000000;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.3s;
+}
+
+.resume-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* MOBILE FIX */
+@media (max-width: 992px) {
+
+  .nav-pill,
+  .resume-btn {
+    margin: 8px 0;
+  }
+}
+.pop-out {
+
+  opacity: 0;
+  transform: scale(0.8);
+  animation: pop 0.8s ease-out forwards;
+  box-shadow: 0.1rem 0.1rem 10px rgb(192, 187, 187) ;
+  /* height: 80vh; */
+  
+  border-radius: 2rem;
+}
+
+@keyframes pop {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@media (max-width:200px)
+{
+  .name-sentence
+  {
+     margin-top: 7rem;
+  font-size: 8vh;
+  }
+
+  /* hobby-img-div */
+}
+@media (max-width:582px)
+{
+  .name-sentence
+  {
+    font-size: 6vh;
+  }
+}
+ /* .name-sentence
+{
+   margin-top: 7rem; 
+   font-size: 2rem;
+  
+}  */
+.yuvraj
+{
+  /* font-size: 10rem; */
+  font-size: 20vh;
+}
+@media (max-width:992px)
+{
+  .yuvraj
+  {
+    font-size: 15vh;
+  }
+  
+}
+.yuvraj::first-letter
+{
+  color: #ff6a00;
+}
+.yuvraj-quote
+{
+  color: #ff6a00;
+  font-family: cursive;
+  background-color: rgba(243, 231, 231, 0.763);
+  border-radius: 1.3rem;
+
+}
+.contact-header-icons
+{
+  font-size:5vh ;
+  position: relative;
+  transition-duration: 0.4s;
+}
+.contact-header-icons:hover
+{
+  /* top: -20px; */
+  transform: scale(1.2,1.2);
+}
+.header-icon-link
+{
+  text-decoration: none;
+  color:  rgb(34, 34, 34);
+  
+}
+.footer-social-label{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: larger;
+  font-weight: 700;
+}
+.contact-footer-icons
+{
+  font-size:3vh ;
+  /* position: relative; */
+  display: inline-block;
+  transition-duration: 0.4s;
+}
+.contact-footer-icons:hover
+{
+  /* top: -20px; */
+  transform: scale(1.2,1.2);
+}
+.footer-icon-link
+{
+  text-decoration: none;
+  color:  rgb(34, 34, 34);
+  /* flex: 1; */
+  
+}
+
+.footer-social-links{
+  display: inline-block;
+  /* gap: 10; */
+}
+/* .instagram-icon:hover
+{
+  color: #ee8f13;
+  
+} */
+.about-me-yuvraj
+{
+  /* border: 2px solid orange; */
+  border-radius: 1rem;
+  box-shadow: 5px 5px 5px rgba(221, 220, 218, 0.432), -2px -2px 5px rgb(92, 92, 92);
+  height: 40vh;
+
+}
+.about-me-heading::first-letter
+{
+  color: #ff6a00;
+}
+.more-about-me-heading::first-letter
+{
+  color: #ff6a00;
+}
+.hobbie-heading
+{
+  background-color: rgba(255, 255, 255, 0.432);
+  border-radius: 2rem;
+}
+.hobbie-heading:hover
+{
+  background-color: #fff;
+}
+
+/* .hobbie-heading::first-letter
+  color: #ff6a00;
+} */
+.about-me-para
+{
+  text-align: justify;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  border: 2px solid transparent;
+  border-radius: 2rem;
+  background-color: rgba(137, 133, 129, 0.216);
+  backdrop-filter: blur(2px);
+  padding: 1rem;
+}
+@media (min-width:992px)
+{
+  .about-me-para
+  {
+    line-height: 2rem;
+  }
+  
+}
+
+.education-heading::first-letter
+{
+  color: #ff6a00;
+}
+
+
+/* hobbie section card css */
+.hobby-card {
+  border-radius: 1.4rem;
+  overflow: hidden;
+  border: transparent;
+}
+
+.hobby-img-div {
+  height: 70%;
+  position: relative;
+ 
+}
+.card-para-div
+{
+  position: absolute;
+  bottom: 0.5rem;
+}
+.hobby-img-div:hover img{
+  transform: scale(1.1);
+}
+
+.hobby-img-div img {
+  height: 100%;
+  object-fit: cover;
+   transition: transform 0.4s;
+}
+
+
+/* .hobby-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 1rem;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.1),rgba(0,0,0,0.75));
+} */
+
+.card-body-about {
+  height: 30%;
+  background-color: #0d0d0d;
+}
+
+.card-title {
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 1px;
+}
+
+@media (min-width:1200px)
+{
+  /* about me div on large screen */
+  .about-me-div
+  {
+    
+    /* height: 400px; */
+    padding: 2rem;
+  }
+  .about-me-para
+  {
+    word-spacing: 0.5rem;
+    margin-top: 3rem;
+    /* padding-right: 5rem; */
+    
+  }
+}
+
+.about-me-div{
+  padding-bottom: 2rem;
+}
+
+.skills-heading::first-letter
+{
+  color: #ff6a00;
+}
+
+
+.section-headings-underline:hover ::after
+{
+  transform: scaleX(1);
+}
+.section-headings-underline
+{
+  width: max-content;
+  size: 72px;
+  position: relative;
+  cursor: pointer;
+  margin: 100px auto;
+}
+.section-headings-underline::after
+{
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  height: 4px;
+  width: 100%;
+  left: 0;
+  background-color: #000000;
+  transition: 0.4s ease-in-out;
+  transform: scaleX(0);
+}
+
+.skill-card-img:hover
+{
+  transform: scale(1.1);
+}
+.skill-card-img
+{
+  transition: 0.4s ease;
+}
+.skill-card
+{
+  overflow: hidden;
+  background-color:#ffffff65;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+
+.email-id
+{
+  color: white;
+  text-decoration: none;
+  
+}
+
+.instagram-icon{
+  color: rgb(227, 16, 51);
+}
+
+.github-icon
+{
+  color: rgb(65, 64, 64);
+}
+.linkedin-icon
+{
+  color: rgb(56, 56, 236);
+}
+.youtube-icon
+{
+  color: red;
+}
+
+.section-top-margin
+{
+  margin-top: 50px;
+}
+
+.padding-top-about
+{
+  padding-top: 100px;;
+}
+.padding-top-hobbie
+{
+  padding-top: 100px !important;
+}
+.padding-top-education
+{
+  padding-top: 100px !important;
+}
+.padding-top-skills
+{
+  padding-top: 130px !important;
+}
+
+
+/* new footer */
+.footer-section {
+  background: #f8f9fa;
+}
+
+.footer-form {
+  background: #ffffff;
+}
+
+/* hr margin */
+
+@media (min-width:992px)
+{
+  .hr-margin
+  {
+    margin-top: 30vh;
+  }
+}
+
+.education-boxes
+{
+  /* border: 1px groove black;s */
+  
+  border-radius: 1rem;
+}
+
+.text-box
+{
+  background-color: #ede8e8!important;
+}
+
+
+/* whatsapp float button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  z-index: 999;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.whatsapp-float:hover { background: #1ebe5d; transform: scale(1.1); color: #fff; }
+
+/* back to top button */
+.back-to-top {
+  position: fixed;
+  bottom: 92px;
+  right: 24px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--fg);
+  font-size: 1.1rem;
+  cursor: pointer;
+  /* display: none; */
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  box-shadow: var(--shadow);
+}
+
+.back-to-top.visible { display: flex; }
+.back-to-top:hover { background: var(--gold); color: #0f172a; border-color: var(--gold); }
+
+
+.form-label-custom {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.form-control-custom {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+  resize: none;
+}
+
