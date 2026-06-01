@@ -1,4 +1,4 @@
-body {
+/* body {
   height: 100vh;
   margin: 0; 
   background: linear-gradient(135deg, #000000ea, #bf8637fc);
@@ -6,8 +6,8 @@ body {
   background-repeat: no-repeat;
   background-image: url(fixed-bg.jpg);
   /* background-image: url(yuvraj_demo.JPG); */
-  background-size: cover;
-} 
+  /* background-size: cover; */
+/* }  */ 
 
 /* NAVBAR BASE */
 .custom-nav {
